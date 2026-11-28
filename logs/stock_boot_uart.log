@@ -1,0 +1,128 @@
+Secure key does not exist
+phy_config efuse load. 
+phy efuse load done. 
+phy_config efuse load done
+bus2dram in_order mode
+HWCONF is 1f
+
+AN7552DRAMC V0.4
+MPLL setting done !!!
+dram_type = PCDDR3, data_rate = 1866
+DIV mode = 2
+APHY RG Setting
+DelayCellTimex100 (cell=1039)
+MRW RK0 MR#2 = 0x220
+MRW RK0 MR#3 = 0x0
+MRW RK0 MR#1 = 0x0
+MRW RK0 MR#0 = 0x1114
+[Dramc] PCDDR AC Timing update 
+DRVP driving setting info: 0x41
+ODTP driving setting info: 0x41
+DRVN driving setting info: 0x40
+ODTN driving setting info: 0x40
+MRW RK0 MR#2 = 0x20
+MRW RK0 MR#1 = 0x80
+MRW RK0 MR#1 = 0x0
+MRW RK0 MR#2 = 0x220
+MRW RK0 MR#3 = 0x4
+MRW RK0 MR#3 = 0x0
+DRAM FLOW DONE!!!
+Secure key does not exist
+phy_config efuse load. 
+phy efuse load done. 
+phy_config efuse load done
+[MTK] Start initializing gpio setting from 0x80004...
+[MTK] Sig MTK_GPIO_LOW found! (4,12)
+[MTK] Start to set GPIO4=0
+[MTK] Start to set GPIO12=0
+[MTK] Sig MTK_GPIO_HIGH found! (6,27)
+[MTK] Start to set GPIO6=1
+[MTK] Start to set GPIO27=1
+L2C_type:256K_L2C
+L1D cache size: 32 KB (with set/asso/line==128/4/64)
+L1I cache size: 32 KB (with set/asso/line==256/2/64)
+L2U cache size: 256 KB (with set/asso/line==256/16/64)
+
+
+U-Boot 2014.04-rc1 (Apr 07 2024 - 02:53:56)
+
+DRAM:  512 MiB
+AN7563PT
+Now running in RAM - U-Boot at: 9edd5000
+spi_nand_probe: mfr_id=0xc8, dev_id=0x1
+Using Flash ECC.
+Detected SPI NAND Flash :  _SPI_NAND_DEVICE_ID_F50L1G41LB, Flash Size=0x8000000
+bmt pool size: 81 
+BMT & BBT Init Success 
+NAND:  0 MiB
+In:    serial
+Out:   serial
+Err:   serial
+CPU0: found redistributor 0 region 0:9ee36570
+Net:   ecnt_eth
+Uip activated
+Not found TC Phy
+No "gpio_active_high" at env file
+
+[MTK[mtk_mw_cmd][588] [addr, writeval] = [0x1fa20218, 0x10]
+[miwifi] jump xiaoqiang image upgrade.
+[miwifi] main_loop: bootcmd="flash imgread 2048;bootm"
+[miwifi] read fac_flag: 0xffffffff
+[miwifi] system in user mode
+[miwifi] boot_wait = off, delay = 0
+Hit any key to stop autoboot:  0 
+[miwifi] bootindex = 1, flag_try_sys1_failed = 0, flag_try_sys2_failed = 1
+.
+bootflag==1 --> booting from second image
+Reading kernel...
+[miwifi] read fac_flag: 0xffffffff
+bootm flag=0, states=70f
+## Loading kernel from FIT Image at 81800000 ...
+   Using 'conf@1' configuration
+   Trying 'kernel@1' kernel subimage
+     Description:  ECONET Linux kernel
+     Type:         Kernel Image
+     Compression:  lzma compressed
+     Data Start:   0x81802b5c
+     Data Size:    3391415 Bytes = 3.2 MiB
+     Architecture: ARM
+     OS:           Linux
+     Load Address: 0x80088000
+     Entry Point:  0x80088000
+     Hash algo:    sha1
+     Hash value:   9c0be8bedef78c7a94be346549dd9e83b6a48f1a
+   Verifying Hash Integrity ... sha1+ OK
+## Loading fdt from FIT Image at 81800000 ...
+   Using 'conf@1' configuration
+   Trying 'fdt@1' fdt subimage
+     Description:  ECONET Flattened Device Tree blob
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x81800110
+     Data Size:    10708 Bytes = 10.5 KiB
+     Architecture: ARM
+   Verifying Hash Integrity ... OK
+   Booting using the fdt blob at 0x81800110
+   Uncompressing Kernel Image ... OK
+   Loading Device Tree to 9cdbc000, end 9cdc19d3 ... OK
+
+Starting kernel ...
+
+[C0]core freq at 800 MHz
+[C0]timer_init: Timer clk is running at 200 Mhz
+[C0]Error: (core_id:7 >= 2) || (func_id:1 >= 8)
+[C0]np_skb_init(): SRAM is allocated to 3e83a4ac
+[C0]===========sync_method_init========
+[C0]timer_isr  Store Value 10001[C0]tdma_tx_init L951 dscpBaseAddr=3e800000 reg:1e800000
+[C0]tdma_tx_init L951 dscpBaseAddr=3e800000 reg:1e800000
+[C0]tdma_set_tx_ring_to_int L109 :: ring:0 1fb50a2c=1010101 1fb50a28=0
+[C0]tdma_set_tx_ring_to_int L109 :: ring:1 1fb50a2c=2020202 1fb50a28=10
+[C0]tdma_tx_init L1010 INTR_TDMA_0 = 184 INTR_PPE_WIFI_BUF_ID = 95
+[C0]set AN7552 flow ctrl
+[C0][tdma_tx_init] PPE_WIFI_BUF_CFG=1fb50fe8, value=9c190110
+[C0]NPU init Version: TLB7.3.283.3700-9
+[C0]wifi_mail_set_wait_npu_band0_on_cpu_wrapper L9633 not support on kite
+[C0]pkt_buf_addr=9b7bc000
+[C0]isForceToCpu=false
+[C0]isForceToCpu=false
+

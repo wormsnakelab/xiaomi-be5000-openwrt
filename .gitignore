@@ -1,0 +1,15 @@
+# Vendor stock NAND backups & proprietary blobs
+backup_stock/
+stock_knowledge/
+stock_knowledge.tar.gz
+
+# Raw un-anonymized photos (with private MAC/SN/handwriting)
+raw_photos/
+
+# Local homelab diaries & scratch files
+denik_prace.md
+scratch/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
