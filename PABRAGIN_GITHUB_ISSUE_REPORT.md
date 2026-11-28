@@ -2,8 +2,13 @@
 
 **Target Repository:** [pabragin/xiaomi-be5000-openwrt](https://github.com/pabragin/xiaomi-be5000-openwrt)  
 **Reporter:** `@wormsnakelab` (Homelab Infrastructure & Testing Lab)  
-**Assistance:** Google DeepMind Antigravity AI  
+**Co-Author / AI Assistance:** Google DeepMind Antigravity AI  
 **Test Date:** November 28, 2026  
+**Lab Repository Mirror:** [wormsnakelab/xiaomi-be5000-openwrt](https://github.com/wormsnakelab/xiaomi-be5000-openwrt)
+
+> [!NOTE]
+> **🤖 AI Transparency & Authorship Notice:**  
+> This laboratory validation, technical telemetry analysis, and issue report were orchestrated, structured, and compiled by **Google DeepMind Antigravity AI** in collaboration with homelab operator `@wormsnakelab`. All physical hardware modifications, UART captures, power-cycle timings, and LibreSpeed/iPerf3 benchmarks are 100% verified empirical measurements executed live on a physical retail Xiaomi BE5000 router.
 
 ---
 
@@ -159,4 +164,4 @@ uci commit luci
 This port is a massive win for the OpenWrt and Wi-Fi 7 community. At its price point, the Xiaomi BE5000 running OpenWrt with full 2.5G WAN line-rate throughput and 1.83 Gbps real Wi-Fi 7 performance is unbeatable.
 
 Huge thanks once again to **@pabragin** for making this possible!  
-If you would like to include any of our benchmark numbers, logs, or pinout photos in your upstream README, feel free to cherry-pick anything from this report or our lab mirror at [wormsnakelab/xiaomi-router-be5000-openwrt](https://github.com/wormsnakelab/xiaomi-router-be5000-openwrt).
+If you would like to include any of our benchmark numbers, logs, or pinout photos in your upstream README, feel free to cherry-pick anything from this report or our lab mirror at [wormsnakelab/xiaomi-be5000-openwrt](https://github.com/wormsnakelab/xiaomi-be5000-openwrt).
