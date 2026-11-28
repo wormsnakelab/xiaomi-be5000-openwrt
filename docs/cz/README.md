@@ -1,4 +1,6 @@
-# Xiaomi Router BE5000 (RD11) – OpenWrt Wi-Fi 7 & 2.5G Dumb AP
+> 🇬🇧 **English version:** For the primary English documentation, please visit [../../README.md](../../README.md).
+
+﻿# Xiaomi Router BE5000 (RD11) – OpenWrt Wi-Fi 7 & 2.5G Dumb AP
 
 [![OpenWrt Version](https://img.shields.io/badge/OpenWrt-SNAPSHOT%20(Linux%206.18.64)-blue.svg)](https://openwrt.org/)
 [![Wi-Fi 7 EHT160](https://img.shields.io/badge/Wi--Fi%207-802.11be%20EHT160-success.svg)](#)
@@ -40,7 +42,7 @@ Komplexní průvodce instalací, odemčením, zálohováním továrního firmwar
 ### 1. Wi-Fi 7 (802.11be) Client Benchmark (Intel BE200, 160 MHz EHT160)
 Testováno z klientského PC (`DESKTOP-U6SN69V`) s adaptérem **Intel Wi-Fi 7 BE200** (linková rychlost **2 882,3 Mb/s**, signál -32 dBm) proti lokálnímu LibreSpeed serveru připojenému přímo do 2.5G WAN portu Xiaomi:
 
-![Wi-Fi 7 Speedtest Result](assets/speedtest_result.png)
+![Wi-Fi 7 Speedtest Result](../../assets/speedtest_result.png)
 
 * **Absolutní špička Download:** **`2 067,44 Mbit/s` (2,07 Gbit/s)** – prolomena hranice 2 Gbit/s vzduchem přímo v prohlížeči!
 * **Absolutní špička Upload:** **`1 399,89 Mbit/s` (1,40 Gbit/s)**
@@ -79,7 +81,7 @@ Pro první instalaci a odemčení U-Bootu je vyžadován USB-TTL převodník (na
   3. **Pin 3:** `TX` (připojit k `RX` převodníku)
   * *(VCC nikdy nezapojovat!)*
 * **Testpoint GPIO 0:** V případě nutnosti nouzového zastavení BootROM se nachází na horní straně PCB:  
-  ![GPIO 0 Location](assets/gpio0-location.jpg)
+  ![GPIO 0 Location](../../assets/gpio0-location.jpg)
 
 ### 📸 Fotodokumentace postupu a rozebrání (Hardware Teardown)
 
@@ -87,13 +89,13 @@ Všechny fotografie v galerii byly pečlivě vybrány, vyčištěny od EXIF meta
 
 | Náhled | Popis kroku | Soubor |
 |:---:|---|---|
-| <img src="assets/gallery/01_xiaomi_be5000_front.jpg" width="280"> | **1. Celkový pohled:** Xiaomi Router BE5000 s rozloženými 5 anténami | `assets/gallery/01_xiaomi_be5000_front.jpg` |
-| <img src="assets/gallery/02_xiaomi_be5000_bottom_label.jpg" width="280"> | **2. Výrobní štítek:** Model `RD18`, 12V/1A, CMIIT ID *(S/N & MAC bezpečně začerněny/rozostřeny)* | `assets/gallery/02_xiaomi_be5000_bottom_label.jpg` |
-| <img src="assets/gallery/03_xiaomi_be5000_disassembly_case.jpg" width="280"> | **3. Demontáž spodního krytu:** Uvolnění západek spodního víka plastovým nástrojem | `assets/gallery/03_xiaomi_be5000_disassembly_case.jpg` |
-| <img src="assets/gallery/04_xiaomi_be5000_antenna_masts.jpg" width="280"> | **4. Vnitřní šasi & antény:** Uspořádání anténních sloupků a vodicích prvků | `assets/gallery/04_xiaomi_be5000_antenna_masts.jpg` |
-| <img src="assets/gallery/05_xiaomi_be5000_pcb_overview.jpg" width="280"> | **5. Přehled PCB desky:** RF stínění, chladič procesoru, anténní kabely a vyvedený UART | `assets/gallery/05_xiaomi_be5000_pcb_overview.jpg` |
-| <img src="assets/gallery/06_xiaomi_be5000_uart_soldering_macro.jpg" width="280"> | **6. Makro pájení UART:** Detailní pohled na plošky `TX`, `GND` a `RX` s připájenými vodiči | `assets/gallery/06_xiaomi_be5000_uart_soldering_macro.jpg` |
-| <img src="assets/gallery/07_xiaomi_be5000_ftdi_3v3_connection.jpg" width="280"> | **7. Připojení k PC:** USB-TTL adaptér FTDI YP-05 s propojkou 3.3V | `assets/gallery/07_xiaomi_be5000_ftdi_3v3_connection.jpg` |
+| <img src="../../assets/gallery/01_xiaomi_be5000_front.jpg" width="280"> | **1. Celkový pohled:** Xiaomi Router BE5000 s rozloženými 5 anténami | `../../assets/gallery/01_xiaomi_be5000_front.jpg` |
+| <img src="../../assets/gallery/02_xiaomi_be5000_bottom_label.jpg" width="280"> | **2. Výrobní štítek:** Model `RD18`, 12V/1A, CMIIT ID *(S/N & MAC bezpečně začerněny/rozostřeny)* | `../../assets/gallery/02_xiaomi_be5000_bottom_label.jpg` |
+| <img src="../../assets/gallery/03_xiaomi_be5000_disassembly_case.jpg" width="280"> | **3. Demontáž spodního krytu:** Uvolnění západek spodního víka plastovým nástrojem | `../../assets/gallery/03_xiaomi_be5000_disassembly_case.jpg` |
+| <img src="../../assets/gallery/04_xiaomi_be5000_antenna_masts.jpg" width="280"> | **4. Vnitřní šasi & antény:** Uspořádání anténních sloupků a vodicích prvků | `../../assets/gallery/04_xiaomi_be5000_antenna_masts.jpg` |
+| <img src="../../assets/gallery/05_xiaomi_be5000_pcb_overview.jpg" width="280"> | **5. Přehled PCB desky:** RF stínění, chladič procesoru, anténní kabely a vyvedený UART | `../../assets/gallery/05_xiaomi_be5000_pcb_overview.jpg` |
+| <img src="../../assets/gallery/06_xiaomi_be5000_uart_soldering_macro.jpg" width="280"> | **6. Makro pájení UART:** Detailní pohled na plošky `TX`, `GND` a `RX` s připájenými vodiči | `../../assets/gallery/06_xiaomi_be5000_uart_soldering_macro.jpg` |
+| <img src="../../assets/gallery/07_xiaomi_be5000_ftdi_3v3_connection.jpg" width="280"> | **7. Připojení k PC:** USB-TTL adaptér FTDI YP-05 s propojkou 3.3V | `../../assets/gallery/07_xiaomi_be5000_ftdi_3v3_connection.jpg` |
 
 ---
 
